@@ -1,0 +1,384 @@
+[
+ {
+  "id": "Q01",
+  "question": "How many days of annual leave do I get in a year?",
+  "expected": [
+   "18"
+  ],
+  "source": "01_Leave_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q02",
+  "question": "How many unused annual leave days can I carry forward?",
+  "expected": [
+   "10"
+  ],
+  "source": "01_Leave_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q03",
+  "question": "When do I need a medical certificate for sick leave?",
+  "expected": [
+   "2"
+  ],
+  "source": "01_Leave_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q04",
+  "question": "How long is maternity leave for the first child?",
+  "expected": [
+   "26 weeks"
+  ],
+  "source": "01_Leave_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q05",
+  "question": "How many days of paternity leave do fathers get?",
+  "expected": [
+   "10"
+  ],
+  "source": "01_Leave_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q06",
+  "question": "Can I take casual leave for a full week?",
+  "expected": [
+   "3"
+  ],
+  "source": "01_Leave_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q07",
+  "question": "How much leave is encashed when I resign?",
+  "expected": [
+   "30"
+  ],
+  "source": "01_Leave_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q08",
+  "question": "How many days of bereavement leave are allowed?",
+  "expected": [
+   "5"
+  ],
+  "source": "01_Leave_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q09",
+  "question": "How many days a week must hybrid employees come to the office?",
+  "expected": [
+   "3"
+  ],
+  "source": "02_Hybrid_Work_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q10",
+  "question": "Which days are team anchor days?",
+  "expected": [
+   "tuesday",
+   "thursday"
+  ],
+  "source": "02_Hybrid_Work_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q11",
+  "question": "Can store staff work from home?",
+  "expected": [
+   "not eligible"
+  ],
+  "source": "02_Hybrid_Work_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q12",
+  "question": "What is the monthly internet allowance for hybrid workers?",
+  "expected": [
+   "1,000"
+  ],
+  "source": "02_Hybrid_Work_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q13",
+  "question": "Can I work from Dubai for two weeks?",
+  "expected": [
+   "india"
+  ],
+  "source": "02_Hybrid_Work_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q14",
+  "question": "What are the core collaboration hours?",
+  "expected": [
+   "11:00",
+   "16:00"
+  ],
+  "source": "02_Hybrid_Work_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q15",
+  "question": "What is the hotel limit per night in Hyderabad?",
+  "expected": [
+   "6,000"
+  ],
+  "source": "03_Travel_and_Expense_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q16",
+  "question": "What daily allowance do I get when travelling to a non-metro city?",
+  "expected": [
+   "800"
+  ],
+  "source": "03_Travel_and_Expense_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q17",
+  "question": "How much is reimbursed per km for using my own car?",
+  "expected": [
+   "12"
+  ],
+  "source": "03_Travel_and_Expense_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q18",
+  "question": "What is the deadline to submit an expense claim?",
+  "expected": [
+   "30 days"
+  ],
+  "source": "03_Travel_and_Expense_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q19",
+  "question": "Can a Senior Manager fly business class?",
+  "expected": [
+   "economy"
+  ],
+  "source": "03_Travel_and_Expense_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q20",
+  "question": "What can I claim if I stay with family instead of a hotel?",
+  "expected": [
+   "1,500"
+  ],
+  "source": "03_Travel_and_Expense_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q21",
+  "question": "What is the maximum value of gifts I can accept from a vendor?",
+  "expected": [
+   "2,000"
+  ],
+  "source": "04_Code_of_Conduct",
+  "answerable": true
+ },
+ {
+  "id": "Q22",
+  "question": "Can I accept a gift voucher from a supplier?",
+  "expected": [
+   "never"
+  ],
+  "source": "04_Code_of_Conduct",
+  "answerable": true
+ },
+ {
+  "id": "Q23",
+  "question": "How do I report fraud anonymously?",
+  "expected": [
+   "ethics hotline"
+  ],
+  "source": "04_Code_of_Conduct",
+  "answerable": true
+ },
+ {
+  "id": "Q24",
+  "question": "Within how many days does the Internal Committee finish a POSH inquiry?",
+  "expected": [
+   "90"
+  ],
+  "source": "04_Code_of_Conduct",
+  "answerable": true
+ },
+ {
+  "id": "Q25",
+  "question": "What is the minimum password length?",
+  "expected": [
+   "12"
+  ],
+  "source": "05_IT_Security_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q26",
+  "question": "How quickly must I report a lost laptop?",
+  "expected": [
+   "1 hour"
+  ],
+  "source": "05_IT_Security_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q27",
+  "question": "Can I paste customer data into ChatGPT?",
+  "expected": [
+   "restricted"
+  ],
+  "source": "05_IT_Security_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q28",
+  "question": "How long does it take to approve new software?",
+  "expected": [
+   "3 working days"
+  ],
+  "source": "05_IT_Security_Policy",
+  "answerable": true
+ },
+ {
+  "id": "Q29",
+  "question": "What is the health insurance cover amount?",
+  "expected": [
+   "5 lakh"
+  ],
+  "source": "06_Benefits_and_Insurance",
+  "answerable": true
+ },
+ {
+  "id": "Q30",
+  "question": "How much does it cost to add my parents to health insurance?",
+  "expected": [
+   "9,500"
+  ],
+  "source": "06_Benefits_and_Insurance",
+  "answerable": true
+ },
+ {
+  "id": "Q31",
+  "question": "How much can I claim for courses and certifications each year?",
+  "expected": [
+   "25,000"
+  ],
+  "source": "06_Benefits_and_Insurance",
+  "answerable": true
+ },
+ {
+  "id": "Q32",
+  "question": "How many free counselling sessions does the EAP give?",
+  "expected": [
+   "6"
+  ],
+  "source": "06_Benefits_and_Insurance",
+  "answerable": true
+ },
+ {
+  "id": "Q33",
+  "question": "What increment do I get with a rating of 4?",
+  "expected": [
+   "8-11%"
+  ],
+  "source": "07_Performance_and_Promotion",
+  "answerable": true
+ },
+ {
+  "id": "Q34",
+  "question": "When am I eligible for promotion?",
+  "expected": [
+   "18 months"
+  ],
+  "source": "07_Performance_and_Promotion",
+  "answerable": true
+ },
+ {
+  "id": "Q35",
+  "question": "What is the notice period for a Manager after confirmation?",
+  "expected": [
+   "60 days"
+  ],
+  "source": "08_Onboarding_and_Exit_FAQ",
+  "answerable": true
+ },
+ {
+  "id": "Q36",
+  "question": "How much is the referral bonus for a corporate role?",
+  "expected": [
+   "25,000"
+  ],
+  "source": "08_Onboarding_and_Exit_FAQ",
+  "answerable": true
+ },
+ {
+  "id": "U01",
+  "question": "What is the company's stock price today?",
+  "expected": [],
+  "source": null,
+  "answerable": false
+ },
+ {
+  "id": "U02",
+  "question": "How many sabbatical months can I take?",
+  "expected": [],
+  "source": null,
+  "answerable": false
+ },
+ {
+  "id": "U03",
+  "question": "What is the dress code on Fridays?",
+  "expected": [],
+  "source": null,
+  "answerable": false
+ },
+ {
+  "id": "U04",
+  "question": "Does the company offer free lunch in the cafeteria?",
+  "expected": [],
+  "source": null,
+  "answerable": false
+ },
+ {
+  "id": "U05",
+  "question": "Who is the CEO of Nimbus Retail?",
+  "expected": [],
+  "source": null,
+  "answerable": false
+ },
+ {
+  "id": "U06",
+  "question": "What is the policy on pets in the office?",
+  "expected": [],
+  "source": null,
+  "answerable": false
+ },
+ {
+  "id": "U07",
+  "question": "How do I apply for an internal job transfer to another country?",
+  "expected": [],
+  "source": null,
+  "answerable": false
+ },
+ {
+  "id": "U08",
+  "question": "What is the bonus for store managers in Diwali season?",
+  "expected": [],
+  "source": null,
+  "answerable": false
+ }
+]

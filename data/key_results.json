@@ -1,0 +1,131 @@
+{
+ "mode": "demo (extractive, no LLM)",
+ "n_docs": 8,
+ "n_chunks": 55,
+ "retrieval": [
+  {
+   "method": "BM25 (keywords)",
+   "hit@1": 0.917,
+   "hit@3": 0.972,
+   "hit@4": 0.972,
+   "MRR": 0.944
+  },
+  {
+   "method": "TF-IDF word + char n-grams",
+   "hit@1": 0.889,
+   "hit@3": 1.0,
+   "hit@4": 1.0,
+   "MRR": 0.94
+  },
+  {
+   "method": "Hybrid (RRF fusion)",
+   "hit@1": 0.917,
+   "hit@3": 1.0,
+   "hit@4": 1.0,
+   "MRR": 0.949
+  }
+ ],
+ "chunk_experiment": [
+  {
+   "chunk_words": 40,
+   "chunks": 67,
+   "hit@1": 0.944,
+   "hit@3": 0.972,
+   "hit@4": 0.972,
+   "MRR": 0.964,
+   "context_tokens_sent": 210.399
+  },
+  {
+   "chunk_words": 80,
+   "chunks": 55,
+   "hit@1": 0.917,
+   "hit@3": 1.0,
+   "hit@4": 1.0,
+   "MRR": 0.949,
+   "context_tokens_sent": 238.107
+  },
+  {
+   "chunk_words": 120,
+   "chunks": 55,
+   "hit@1": 0.917,
+   "hit@3": 1.0,
+   "hit@4": 1.0,
+   "MRR": 0.949,
+   "context_tokens_sent": 238.107
+  },
+  {
+   "chunk_words": 200,
+   "chunks": 55,
+   "hit@1": 0.917,
+   "hit@3": 1.0,
+   "hit@4": 1.0,
+   "MRR": 0.949,
+   "context_tokens_sent": 238.107
+  },
+  {
+   "chunk_words": 400,
+   "chunks": 55,
+   "hit@1": 0.917,
+   "hit@3": 1.0,
+   "hit@4": 1.0,
+   "MRR": 0.949,
+   "context_tokens_sent": 238.107
+  }
+ ],
+ "gate": {
+  "threshold": 0.3,
+  "answerable_kept": 1.0,
+  "offtopic_blocked": 0.5
+ },
+ "answers": {
+  "answer accuracy (answerable)": 0.9166666666666666,
+  "correct source cited (answerable)": 0.9722222222222222,
+  "correct refusal (not in docs)": 0.625,
+  "overall accuracy": 0.8636363636363636,
+  "median latency (s)": 0.002
+ },
+ "misses": [
+  {
+   "id": "Q02",
+   "question": "How many unused annual leave days can I carry forward?",
+   "answerable": true,
+   "bot_answered": true,
+   "answer": "On resignation, unused annual leave up to a maximum of 30 days is encashed at the basic salary rate. [01_Leave_Policy#8] Full-time employees earn 18 days of ann"
+  },
+  {
+   "id": "Q11",
+   "question": "Can store staff work from home?",
+   "answerable": true,
+   "bot_answered": true,
+   "answer": "Store staff who work on a public holiday receive a compensatory day off within 30 days. [01_Leave_Policy#7]"
+  },
+  {
+   "id": "Q13",
+   "question": "Can I work from Dubai for two weeks?",
+   "answerable": true,
+   "bot_answered": true,
+   "answer": "Maternity leave is 26 weeks of paid leave for the first two children and 12 weeks for the third child onwards, in line with the Maternity Benefit Act. [01_Leave"
+  },
+  {
+   "id": "U04",
+   "question": "Does the company offer free lunch in the cafeteria?",
+   "answerable": false,
+   "bot_answered": true,
+   "answer": "The Employee Assistance Programme (EAP) offers 6 free confidential counselling sessions per year. [06_Benefits_and_Insurance#5]"
+  },
+  {
+   "id": "U06",
+   "question": "What is the policy on pets in the office?",
+   "answerable": false,
+   "bot_answered": true,
+   "answer": "Hybrid employees must work from the office at least 3 days per week. [02_Hybrid_Work_Policy#3] Tuesday and Thursday are team anchor days when every hybrid emplo"
+  },
+  {
+   "id": "U08",
+   "question": "What is the bonus for store managers in Diwali season?",
+   "answerable": false,
+   "bot_answered": true,
+   "answer": "Employees who refer a candidate who is hired receive a referral bonus of Rs 25,000 for corporate roles and Rs 5,000 for store roles, paid after the new hire com"
+  }
+ ]
+}

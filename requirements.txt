@@ -1,0 +1,14 @@
+anthropic>=0.40
+rank-bm25
+scikit-learn
+scipy
+numpy
+pandas
+pypdf
+python-docx
+matplotlib
+seaborn
+jupyter
+streamlit
+# only to regenerate the sample documents:
+reportlab
